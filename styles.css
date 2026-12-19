@@ -603,7 +603,7 @@ ul {
   align-items: center;
   gap: 1rem;
   max-width: 46rem;
-  margin: 0 auto 1.75rem;
+  margin: 1.75rem auto 0;
   padding: 1rem 1.25rem;
   border-radius: var(--radius);
   background: linear-gradient(120deg, rgba(124, 92, 240, 0.1), rgba(60, 200, 230, 0.12));
@@ -628,7 +628,7 @@ ul {
 }
 
 .callout + .callout {
-  margin-top: -0.75rem;
+  margin-top: 1rem;
 }
 
 .callout a {
