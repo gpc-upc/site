@@ -34,10 +34,6 @@ th {
 
 body {
   font-family: "Poppins", sans-serif;
-  background-image: url("assets/bg.png");
-  background-position: center center;
-  background-size: cover;
-  background-repeat: no-repeat;
 }
 
 nav {

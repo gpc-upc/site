@@ -14,8 +14,8 @@ navLinks.addEventListener("click", (e) => {
   menuBtnIcon.setAttribute("class", "ri-menu-line");
 });
 
-// TABLA CON PAGINACIÓN
-$(document).ready(function () {
+// TABLA CON PAGINACIÓN (solo en páginas que cargan jQuery y DataTables, como admision.html)
+if (window.jQuery && jQuery.fn.DataTable) $(document).ready(function () {
   $('#tablaResultados').DataTable({
     pageLength: 10,
     lengthChange: false,
