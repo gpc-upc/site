@@ -1,72 +1,146 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
     <title>GPC UPC</title>
+    <meta name="description" content="Grupo de Programación Competitiva de la UPC: capacitación avanzada en algoritmos y estructuras de datos para representar a la universidad en las competencias de programación más importantes." />
+    <meta name="theme-color" content="#164173" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GPC-UPC · Grupo de Programación Competitiva" />
+    <meta property="og:description" content="Capacitación avanzada en algoritmos y estructuras de datos para representar a la UPC en las competencias de programación más importantes." />
+    <meta property="og:image" content="https://gpc-upc.github.io/site/images/og-image.jpg" />
+    <meta property="og:url" content="https://gpc-upc.github.io/site/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
-    <nav>
-      <div class="nav__header">
-        <div class="nav__logo">
-          <a href="#">
-            <img src="images/logo.jpg" alt="logo" />
-            <span></span>
-          </a>
-        </div>
-        <div class="nav__menu__btn" id="menu-btn">
+    <header class="site-nav" id="site-nav">
+      <div class="container nav__inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo-160.png" alt="" width="46" height="46" />
+          <span>GPC <b>UPC</b></span>
+        </a>
+        <button class="nav__toggle" id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
           <i class="ri-menu-line"></i>
+        </button>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Inicio</a></li>
+          <li><a href="contest.html">Concursos</a></li>
+          <li><a href="admision.html">Admisión</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__text reveal">
+            <h1 class="grad-text">GPC-UPC</h1>
+            <p class="hero__lead">Grupo de Programación Competitiva</p>
+            <p class="hero__desc">
+              Somos un grupo de estudios de la Facultad de Ingeniería dedicado a la programación competitiva.
+              Brindamos a nuestros integrantes capacitación avanzada en algoritmos y estructuras de datos para
+              representar a la universidad en las más importantes competencias de programación.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="contest.html">Ver concursos <i class="ri-arrow-right-line"></i></a>
+              <a class="btn btn--ghost" href="admision.html"><i class="ri-user-star-line"></i> Ingresantes 2026</a>
+            </div>
+            <ul class="socials" aria-label="Redes sociales">
+              <li><a href="https://www.facebook.com/gpcupc" target="_blank" rel="noopener" aria-label="Facebook"><i class="ri-facebook-circle-fill"></i></a></li>
+              <li><a href="https://www.instagram.com/gpcupc" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-fill"></i></a></li>
+              <li><a href="https://www.linkedin.com/company/programacion-competitiva-upc" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a></li>
+              <li><a href="https://www.youtube.com/@GPCUPC" target="_blank" rel="noopener" aria-label="YouTube"><i class="ri-youtube-fill"></i></a></li>
+            </ul>
+          </div>
+          <figure class="hero__media reveal">
+            <img src="images/portada.jpg" alt="Integrantes del GPC-UPC frente al pabellón de Ingeniería Informática" width="1200" height="720" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="eyebrow">¿Qué es?</span>
+            <h2>Programación Competitiva</h2>
+            <p>
+              Deporte mental que consiste en resolver problemas de índole algorítmico, lógico y matemático,
+              a través de programas computacionales eficientes.
+            </p>
+          </div>
+          <div class="features">
+            <article class="feature reveal">
+              <div class="feature__icon"><i class="ri-brain-line"></i></div>
+              <h3>Algoritmos y estructuras de datos</h3>
+              <p>Capacitación avanzada en las técnicas que se usan para resolver problemas en competencias.</p>
+            </article>
+            <article class="feature reveal">
+              <div class="feature__icon"><i class="ri-trophy-line"></i></div>
+              <h3>Competencias</h3>
+              <p>Representamos a la UPC en las competencias de programación más importantes del mundo.</p>
+            </article>
+            <article class="feature reveal">
+              <div class="feature__icon"><i class="ri-team-line"></i></div>
+              <h3>Grupo de estudios</h3>
+              <p>Una comunidad de la Facultad de Ingeniería que entrena, aprende y compite en equipo.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container">
+          <div class="cta__box reveal">
+            <h2>Conoce los concursos en los que participamos</h2>
+            <p>ICPC, TCS CodeVita, Maratón Femenina de Programación y Codificadas</p>
+            <a class="btn btn--light" href="contest.html">Ver concursos <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <img src="images/logo-160.png" alt="" width="46" height="46" />
+            <span>GPC <b>UPC</b></span>
+          </a>
+          <p>Grupo de Programación Competitiva de la Facultad de Ingeniería de la UPC.</p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="contest.html">Concursos</a></li>
+            <li><a href="admision.html">Admisión</a></li>
+            <li><a href="https://github.com/gpc-upc" target="_blank" rel="noopener">Repositorio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Síguenos</h3>
+          <ul class="socials" aria-label="Redes sociales">
+            <li><a href="https://www.facebook.com/gpcupc" target="_blank" rel="noopener" aria-label="Facebook"><i class="ri-facebook-circle-fill"></i></a></li>
+            <li><a href="https://www.instagram.com/gpcupc" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-fill"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/programacion-competitiva-upc" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a></li>
+            <li><a href="https://www.youtube.com/@GPCUPC" target="_blank" rel="noopener" aria-label="YouTube"><i class="ri-youtube-fill"></i></a></li>
+          </ul>
         </div>
       </div>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="contest.html">Concursos</a></li>
-        <li><a href="admision.html">Admisión</a></li>
-        <li><a href="https://github.com/gpc-upc">Repositorio</a></li>
-      </ul>
-    </nav>
-    <header class="header__container">
-        <div class="header__image">
-            <img src="images/portada.png" alt="header"/>
-        </div>
-        <div class="header__content">
-            <h1>
-                GPC-UPC <br/>
-            </h1>
-            <p>
-                El Grupo de Programación Competitiva UPC, es un grupo de estudios de la Facultad de Ingeniería dedicado a la programación competitiva, brindando a 
-                sus integrantes capacitación avanzada en algoritmos y estructuras de datos, permitiéndoles de esta manera representar a nuestra universidad en
-                las más importantes competencias de programación.
-            </p>
-            <span class="h1__span-1">Programación Competitiva</span>
-            <p>
-                Deporte mental que consiste en resolver problemas de índole algorítmico, lógico y matemático, a través de 
-                programas computacionales eficientes.
-            </p>
-            <ul class="socials">
-                <li>
-                    <a href="https://www.facebook.com/gpcupc"><i class="ri-facebook-circle-fill"></i></a>
-                </li>
-                <li>
-                    <a href="https://www.instagram.com/gpcupc"><i class="ri-instagram-fill"></i></a>
-                </li>
-                <li>
-                    <a href="https://www.linkedin.com/company/programacion-competitiva-upc"><i class="ri-linkedin-box-fill"></i></a>
-                </li>
-                <li>
-                    <a href="https://www.youtube.com/@GPCUPC"><i class="ri-youtube-fill"></i></a>
-                </li>
-            </ul>
-            <div class="header__bar">
-                Grupo de Programación Competitiva UPC. All rights reserved.
-            </div>
-        </div>
-    </header>
+      <div class="container footer__bottom">
+        © <span class="year">2026</span> Grupo de Programación Competitiva UPC. Todos los derechos reservados.
+      </div>
+    </footer>
+
     <script src="main.js"></script>
   </body>
 </html>

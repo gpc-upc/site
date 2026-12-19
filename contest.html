@@ -1,85 +1,163 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
-      rel="stylesheet"
-    />
+    <title>Concursos · GPC UPC</title>
+    <meta name="description" content="Concursos de programación en los que participa el GPC-UPC: ICPC, TCS CodeVita, Maratón Femenina de Programación y Codificadas." />
+    <meta name="theme-color" content="#164173" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Concursos · GPC-UPC" />
+    <meta property="og:description" content="ICPC, TCS CodeVita, Maratón Femenina de Programación y Codificadas." />
+    <meta property="og:image" content="https://gpc-upc.github.io/site/images/og-image.jpg" />
+    <meta property="og:url" content="https://gpc-upc.github.io/site/contest.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <title>GPC UPC</title>
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
-    <nav>
-      <div class="nav__header">
-        <div class="nav__logo">
-          <a href="#">
-            <img src="images/logo.jpg" alt="logo" />
-            <span></span>
-          </a>
-        </div>
-        <div class="nav__menu__btn" id="menu-btn">
+    <header class="site-nav" id="site-nav">
+      <div class="container nav__inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo-160.png" alt="" width="46" height="46" />
+          <span>GPC <b>UPC</b></span>
+        </a>
+        <button class="nav__toggle" id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
           <i class="ri-menu-line"></i>
+        </button>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="contest.html" class="active" aria-current="page">Concursos</a></li>
+          <li><a href="admision.html">Admisión</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container reveal">
+          <span class="eyebrow"><i class="ri-trophy-line"></i> Competencias</span>
+          <h1>Concursos</h1>
+          <p>Los principales concursos en los que participamos</p>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container cards">
+          <article class="card reveal">
+            <a class="card__media" href="https://icpc.global/" target="_blank" rel="noopener" aria-label="Ir a la web oficial del ICPC (se abre en otra pestaña)">
+              <img src="images/concurso-icpc.jpg" alt="Integrantes del GPC-UPC en el ICPC" width="960" height="600" loading="lazy" />
+            </a>
+            <div class="card__body">
+              <div class="tags">
+                <span class="tag"><i class="ri-group-line"></i> Equipos de 3</span>
+                <span class="tag tag--accent"><i class="ri-earth-line"></i> Mundial de programación</span>
+              </div>
+              <h2>International Collegiate Programming Contest (ICPC)</h2>
+              <p>
+                Es la más grande, antigua y prestigiosa competencia mundial de programación. Se participa en
+                equipos de 3 estudiantes de la misma universidad y consta de varias fases de clasificación hasta
+                llegar a la final mundial.
+              </p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <a class="card__media" href="https://codevita.tcsapps.com/" target="_blank" rel="noopener" aria-label="Ir a la web oficial de TCS CodeVita (se abre en otra pestaña)">
+              <img src="images/concurso-codevita.jpg" alt="Finalistas de TCS CodeVita en la gran final en la India" width="960" height="600" loading="lazy" />
+            </a>
+            <div class="card__body">
+              <div class="tags">
+                <span class="tag"><i class="ri-computer-line"></i> 2 fases virtuales</span>
+                <span class="tag tag--accent"><i class="ri-map-pin-line"></i> Final en la India</span>
+              </div>
+              <h2>TCS CodeVita</h2>
+              <p>
+                Concurso mundial de programación dirigido a estudiantes universitarios, organizado por Tata
+                Consultancy Services (TCS). Consta de 2 fases virtuales de clasificación para llegar a la final
+                que se realiza en la India.
+              </p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <a class="card__media" href="https://mfp.ic.unicamp.br/" target="_blank" rel="noopener" aria-label="Ir a la web oficial de la Maratón Femenina de Programación (se abre en otra pestaña)">
+              <img src="images/concurso-mfp.jpg" alt="Participantes de la Maratón Femenina de Programación con la bandera del Perú" width="960" height="600" loading="lazy" />
+            </a>
+            <div class="card__body">
+              <div class="tags">
+                <span class="tag"><i class="ri-women-line"></i> Femenino</span>
+                <span class="tag tag--accent"><i class="ri-map-pin-line"></i> Final en Brasil</span>
+              </div>
+              <h2>Maratón Femenina de Programación (MFP)</h2>
+              <p>
+                Concurso femenino de programación dirigido a estudiantes universitarias de Latinoamérica,
+                organizado por la Sociedad Brasileña de Computación (SBC). Consta de una fase virtual de
+                clasificación para llegar a la final que se realiza en Brasil.
+              </p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <a class="card__media" href="https://tcscodificadas.com/" target="_blank" rel="noopener" aria-label="Ir a la web oficial de Codificadas (se abre en otra pestaña)">
+              <img src="images/concurso-codificadas.jpg" alt="Participantes compitiendo en la gran final de Codificadas" width="960" height="600" loading="lazy" />
+            </a>
+            <div class="card__body">
+              <div class="tags">
+                <span class="tag"><i class="ri-women-line"></i> Femenino</span>
+                <span class="tag tag--accent"><i class="ri-earth-line"></i> Latinoamérica</span>
+              </div>
+              <h2>Codificadas</h2>
+              <p>
+                Concurso femenino de programación a nivel latinoamericano, organizado por Tata Consultancy
+                Services (TCS). Consta de una fase virtual de clasificación para llegar a la final que se realiza
+                en uno de los países latinos en donde TCS tiene presencia.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <img src="images/logo-160.png" alt="" width="46" height="46" />
+            <span>GPC <b>UPC</b></span>
+          </a>
+          <p>Grupo de Programación Competitiva de la Facultad de Ingeniería de la UPC.</p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="contest.html">Concursos</a></li>
+            <li><a href="admision.html">Admisión</a></li>
+            <li><a href="https://github.com/gpc-upc" target="_blank" rel="noopener">Repositorio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Síguenos</h3>
+          <ul class="socials" aria-label="Redes sociales">
+            <li><a href="https://www.facebook.com/gpcupc" target="_blank" rel="noopener" aria-label="Facebook"><i class="ri-facebook-circle-fill"></i></a></li>
+            <li><a href="https://www.instagram.com/gpcupc" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-fill"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/programacion-competitiva-upc" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a></li>
+            <li><a href="https://www.youtube.com/@GPCUPC" target="_blank" rel="noopener" aria-label="YouTube"><i class="ri-youtube-fill"></i></a></li>
+          </ul>
         </div>
       </div>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="contest.html">Concursos</a></li>
-        <li><a href="admision.html">Admisión</a></li>
-        <li><a href="https://github.com/gpc-upc">Repositorio</a></li>
-      </ul>
-    </nav>
-    <header class="header__container_gg">
-        
-        <div class="header__content">
-            <span class="h1__span-1">International Collegiate Programming Contest (ICPC)</span>
-            <p>
-                Es la más grande, antigua y prestigiosa competencia mundial de programación. Se participa en 
-                equipos de 3 estudiantes de la misma universidad y consta de varias fases de clasificación hasta llegar a la final mundial.
-            </p>
-            <img src="images/icpc.png" alt="icpc" />
+      <div class="container footer__bottom">
+        © <span class="year">2026</span> Grupo de Programación Competitiva UPC. Todos los derechos reservados.
+      </div>
+    </footer>
 
-            <span class="h1__span-1">TCS Codevita</span>
-            <p>
-              Concurso mundial de programación dirigido a estudiantes universitarios, organizado por Tata Consultancy Services (TCS). Consta
-              de 2 fases virtuales de clasificación para llegar a la final que se realiza en la India.
-            </p>
-            <img src="images/codevita.png" alt="codevita" />
-
-            <span class="h1__span-1">Maratón Femenina de Programación (MFP)</span>
-            <p>
-              Concurso femenino de programación dirigido a estudiantes universitarias de Latinoamérica, organizado por la Sociedad Brasileña de Computación (SBC). Consta
-              de una fase virtual de clasificación para llegar a la final que se realiza en Brasil.
-            </p>
-            <img src="images/mfp.png" alt="mfp" />
-
-            <span class="h1__span-1">Codificadas</span>
-            <p>
-              Concurso femenino de programación a nivel latinoamericano, organizado por Tata Consultancy Services (TCS). Consta
-              de una fase virtual de clasificación para llegar a la final que se realiza en uno de los países latinos en donde TCS tiene presencia.
-            </p>
-            <img src="images/codificadas.png" alt="codificadas" />
-
-            <ul class="socials">
-                <li>
-                    <a href="https://www.facebook.com/gpcupc"><i class="ri-facebook-circle-fill"></i></a>
-                </li>
-                <li>
-                    <a href="https://www.instagram.com/gpcupc"><i class="ri-instagram-fill"></i></a>
-                </li>
-                <li>
-                    <a href="https://www.linkedin.com/company/programacion-competitiva-upc"><i class="ri-linkedin-box-fill"></i></a>
-                </li>
-                <li>
-                    <a href="https://www.youtube.com/@GPCUPC"><i class="ri-youtube-fill"></i></a>
-                </li>
-            </ul>
-            <div class="header__bar">
-                Grupo de Programación Competitiva UPC. All rights reserved.
-            </div>
-        </div>
-    </header>
     <script src="main.js"></script>
   </body>
 </html>

@@ -1,42 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
-      rel="stylesheet"
-    />
+    <title>Admisión · GPC UPC</title>
+    <meta name="description" content="Listado de ingresantes al Grupo de Programación Competitiva UPC 2026." />
+    <meta name="theme-color" content="#164173" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ingresantes 2026 · GPC-UPC" />
+    <meta property="og:description" content="Listado de ingresantes al Grupo de Programación Competitiva UPC 2026." />
+    <meta property="og:image" content="https://gpc-upc.github.io/site/images/og-image.jpg" />
+    <meta property="og:url" content="https://gpc-upc.github.io/site/admision.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet"
-      href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css"
-    />
-    <title>GPC UPC</title>
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
-    <nav>
-      <div class="nav__header">
-        <div class="nav__logo">
-          <a href="#">
-            <img src="images/logo.jpg" alt="logo" />
-            <span></span>
-          </a>
-        </div>
-        <div class="nav__menu__btn" id="menu-btn">
+    <header class="site-nav" id="site-nav">
+      <div class="container nav__inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo-160.png" alt="" width="46" height="46" />
+          <span>GPC <b>UPC</b></span>
+        </a>
+        <button class="nav__toggle" id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
           <i class="ri-menu-line"></i>
-        </div>
+        </button>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="contest.html">Concursos</a></li>
+          <li><a href="admision.html" class="active" aria-current="page">Admisión</a></li>
+        </ul>
       </div>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="contest.html">Concursos</a></li>
-        <li><a href="admision.html">Admisión</a></li>
-        <li><a href="https://github.com/gpc-upc">Repositorio</a></li>
-      </ul>
-    </nav>
-    <header class="header__container_2">
-      <span class="h1__span-1" style="text-align: center;">Ingresantes GPC 2026</span>
-      <p style="border-spacing: 100px;font-size: 14px;">&nbsp;&nbsp;&nbsp;*El presente listado no contiene información sobre el puesto alcanzado en el concurso</p>
-      <table id="tablaResultados" class="tablita"> 
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container reveal">
+          <span class="eyebrow"><i class="ri-user-star-line"></i> Admisión</span>
+          <h1>Ingresantes GPC 2026</h1>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="callout reveal">
+            <div class="callout__icon"><i class="ri-calendar-event-line"></i></div>
+            <p>Recuerda que tenemos convocatorias de admisión a finales de cada ciclo.</p>
+          </div>
+          <div class="table-card reveal">
+      <table id="tablaResultados" class="tablita">
         <thead>
           <tr>
             <th> Apellidos y Nombres</th>
@@ -81,25 +100,44 @@
         <tr><td>Zapata Peña Dalia</td><td>San Isidro</td><td>Ing. de Sistemas</td><td>GPC-SM</td></tr>
         </tbody>
       </table>
+          </div>
+        </div>
+      </section>
+    </main>
 
-      <ul class="socials">
-          <li>
-              <a href="https://www.facebook.com/gpcupc"><i class="ri-facebook-circle-fill"></i></a>
-          </li>
-          <li>
-              <a href="https://www.instagram.com/gpcupc"><i class="ri-instagram-fill"></i></a>
-          </li>
-          <li>
-              <a href="https://www.linkedin.com/company/programacion-competitiva-upc"><i class="ri-linkedin-box-fill"></i></a>
-          </li>
-          <li>
-              <a href="https://www.youtube.com/@GPCUPC"><i class="ri-youtube-fill"></i></a>
-          </li>
-      </ul>
-      <div class="header__bar">
-          Grupo de Programación Competitiva UPC. All rights reserved.
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <img src="images/logo-160.png" alt="" width="46" height="46" />
+            <span>GPC <b>UPC</b></span>
+          </a>
+          <p>Grupo de Programación Competitiva de la Facultad de Ingeniería de la UPC.</p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="contest.html">Concursos</a></li>
+            <li><a href="admision.html">Admisión</a></li>
+            <li><a href="https://github.com/gpc-upc" target="_blank" rel="noopener">Repositorio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Síguenos</h3>
+          <ul class="socials" aria-label="Redes sociales">
+            <li><a href="https://www.facebook.com/gpcupc" target="_blank" rel="noopener" aria-label="Facebook"><i class="ri-facebook-circle-fill"></i></a></li>
+            <li><a href="https://www.instagram.com/gpcupc" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-fill"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/programacion-competitiva-upc" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a></li>
+            <li><a href="https://www.youtube.com/@GPCUPC" target="_blank" rel="noopener" aria-label="YouTube"><i class="ri-youtube-fill"></i></a></li>
+          </ul>
+        </div>
       </div>
-    </header>
+      <div class="container footer__bottom">
+        © <span class="year">2026</span> Grupo de Programación Competitiva UPC. Todos los derechos reservados.
+      </div>
+    </footer>
+
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
     <script src="main.js"></script>
