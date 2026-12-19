@@ -627,6 +627,23 @@ ul {
   color: var(--navy);
 }
 
+.callout + .callout {
+  margin-top: -0.75rem;
+}
+
+.callout a {
+  color: var(--purple);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(88, 30, 141, 0.35);
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.callout a:hover {
+  text-decoration-color: currentColor;
+}
+
 .table-card {
   padding: 1.25rem;
   border-radius: var(--radius);
