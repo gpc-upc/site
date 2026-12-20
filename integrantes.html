@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Integrantes · GPC UPC</title>
+    <meta name="description" content="Integrantes del Grupo de Programación Competitiva UPC: coaches y Grupo Senior." />
+    <meta name="theme-color" content="#164173" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Integrantes · GPC-UPC" />
+    <meta property="og:description" content="Coaches y Grupo Senior del GPC-UPC." />
+    <meta property="og:image" content="https://gpc-upc.github.io/site/images/og-image.jpg" />
+    <meta property="og:url" content="https://gpc-upc.github.io/site/integrantes.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>document.documentElement.classList.add("js");</script>
+  </head>
+  <body>
+    <header class="site-nav" id="site-nav">
+      <div class="container nav__inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo-160.png" alt="" width="46" height="46" />
+          <span>GPC <b>UPC</b></span>
+        </a>
+        <button class="nav__toggle" id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+          <i class="ri-menu-line"></i>
+        </button>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="admision.html">Admisión</a></li>
+          <li><a href="contest.html">Concursos</a></li>
+          <li><a href="integrantes.html" class="active" aria-current="page">Integrantes</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container reveal">
+          <span class="eyebrow"><i class="ri-team-line"></i> Equipo</span>
+          <h1>Integrantes</h1>
+        </div>
+      </section>
+
+      <!--
+        Para añadir a alguien, copia un bloque <article class="member">…</article>
+        y cambia la foto, el nombre y la carrera. La foto va en images/integrantes/
+        (cuadrada, unos 400 × 400 px). Sin foto se muestra el icono de persona:
+          <div class="member__photo"><img src="images/integrantes/nombre.jpg" alt="Nombre Apellido" loading="lazy" /></div>
+      -->
+
+      <section class="section section--members">
+        <div class="container">
+          <div class="members__head reveal">
+            <div class="members__icon"><i class="ri-medal-line"></i></div>
+            <h2>Coaches</h2>
+          </div>
+          <div class="members">
+              <article class="member reveal">
+                <div class="member__photo"><img src="images/integrantes/rodolfo-mercado.jpg" alt="Rodolfo Mercado" width="400" height="400" loading="lazy" /></div>
+                <h3>Rodolfo Mercado</h3>
+              </article>
+              <article class="member reveal">
+                <div class="member__photo"><i class="ri-user-3-line" aria-hidden="true"></i></div>
+                <h3>Nombre y apellido</h3>
+              </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--members section--soft">
+        <div class="container">
+          <div class="members__head reveal">
+            <div class="members__icon"><i class="ri-star-line"></i></div>
+            <h2>Grupo Senior</h2>
+          </div>
+          <div class="members">
+              <article class="member reveal">
+                <div class="member__photo"><img src="images/integrantes/cristian-coaguila.jpg" alt="Cristian Coaguila" width="400" height="400" loading="lazy" /></div>
+                <h3>Cristian Coaguila</h3>
+                <p>C. de la Computación</p>
+              </article>
+              <article class="member reveal">
+                <div class="member__photo"><img src="images/integrantes/cristian-medina.jpg" alt="Cristian Medina" width="400" height="400" loading="lazy" /></div>
+                <h3>Cristian Medina</h3>
+                <p>Ing. de Software</p>
+              </article>
+              <article class="member reveal">
+                <div class="member__photo"><img src="images/integrantes/fabrizio-santi.jpg" alt="Fabrizio Santi" width="400" height="400" loading="lazy" /></div>
+                <h3>Fabrizio Santi</h3>
+                <p>Ing. de Software</p>
+              </article>
+              <article class="member reveal">
+                <div class="member__photo"><i class="ri-user-3-line" aria-hidden="true"></i></div>
+                <h3>Nombre y apellido</h3>
+                <p>Carrera</p>
+              </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <img src="images/logo-160.png" alt="" width="46" height="46" />
+            <span>GPC <b>UPC</b></span>
+          </a>
+          <p>Grupo de Programación Competitiva de la Facultad de Ingeniería de la UPC.</p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="admision.html">Admisión</a></li>
+            <li><a href="contest.html">Concursos</a></li>
+            <li><a href="integrantes.html">Integrantes</a></li>
+            <li><a href="https://github.com/gpc-upc" target="_blank" rel="noopener">Repositorio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Síguenos</h3>
+          <ul class="socials" aria-label="Redes sociales">
+            <li><a href="https://www.facebook.com/gpcupc" target="_blank" rel="noopener" aria-label="Facebook"><i class="ri-facebook-circle-fill"></i></a></li>
+            <li><a href="https://www.instagram.com/gpcupc" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-fill"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/programacion-competitiva-upc" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a></li>
+            <li><a href="https://www.youtube.com/@GPCUPC" target="_blank" rel="noopener" aria-label="YouTube"><i class="ri-youtube-fill"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        © <span class="year">2026</span> Grupo de Programación Competitiva UPC. Todos los derechos reservados.
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
