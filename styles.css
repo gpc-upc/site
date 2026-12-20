@@ -1017,7 +1017,12 @@ table.dataTable.no-footer {
 
 @media (min-width: 640px) {
   .cards--center {
-    grid-template-columns: repeat(auto-fit, minmax(0, 540px));
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+  }
+  .cards--center > .card {
+    flex: 0 1 calc((100% - 1.5rem) / 2);
+    max-width: 540px;
   }
 }

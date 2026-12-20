@@ -14,6 +14,7 @@
 
 - Medalla de bronce en el CodeVita 2026: Sebastian Valdivia (Ciencias de la Computación) logró el 3er puesto a nivel mundial en la Gran Final del CodeVita realizada en la India, luego de haber enfrentado a más de 146 mil estudiantes de 109 países.
 - Clasificación al ICPC Latin America Championship 2027: Nuestro equipo ReReReRe:Monaschinas ocupó el puesto 28 en toda Latinoamérica en la fase regional del ICPC, lo cual nos permitió clasificar a la Final Latinoamericana, a realizarse en México en 2027.
+- Finalistas de la Maratón Femenina de Programación: Desde el 2024 hemos logrado clasificar consecutivamente a la Final de la Maratón Femenina de Programación (MFP), la cual se realiza en Brasil.
 
 ## Concursos en los que participamos
 
