@@ -1,0 +1,45 @@
+# GPC-UPC · Grupo de Programación Competitiva de la UPC
+
+> Grupo de estudios de la Universidad Peruana de Ciencias Aplicadas (UPC), en Lima, Perú. Entrena a estudiantes en algoritmos y estructuras de datos para representar a la universidad en concursos de programación competitiva.
+
+## Páginas
+
+- [Inicio](https://gpc-upc.github.io/site/): qué es el GPC-UPC y qué es la programación competitiva.
+- [Integrantes](https://gpc-upc.github.io/site/integrantes.html): coaches y Grupo Senior.
+- [Concursos](https://gpc-upc.github.io/site/contest.html): ICPC, TCS CodeVita, Maratón Femenina de Programación (MFP) y Codificadas.
+- [Admisión](https://gpc-upc.github.io/site/admision.html): ingresantes 2026. Hay convocatorias de admisión al final de cada ciclo.
+
+## Concursos en los que participamos
+
+- ICPC (https://icpc.global/): competencia internacional universitaria por equipos de 3.
+- TCS CodeVita (https://codevita.tcsapps.com/): dos fases virtuales y final en la India.
+- Maratón Femenina de Programación (https://mfp.ic.unicamp.br/): competencia femenina con final en Brasil.
+- Codificadas (https://tcscodificadas.com/): competencia femenina en Latinoamérica.
+
+## Integrantes
+
+### Coaches
+- Luis Rivera
+- Rodolfo Mercado
+- Hans Amaro
+
+### Grupo Senior
+- Cristian Coaguila (Ciencias de la Computación)
+- Cristian Medina (Ingeniería de Software)
+- Edison Coaguila (Ciencias de la Computación)
+- Fabrizio Santi (Ingeniería de Software)
+- Imanol Limache (Ingeniería de Software)
+- Matías del Castillo (Ciencias de la Computación)
+- Pamela Rivera (Ciencias de la Computación)
+- Sebastian Valdivia (Ciencias de la Computación)
+- Sergio Iglesias (Ingeniería de Software)
+- Vanessa Barrientos (Ciencias de la Computación)
+
+## Enlaces
+
+- Concursos de admisión pasados (Codeforces): https://codeforces.com/group/A0gncFMPIV/contests
+- GitHub: https://github.com/gpc-upc
+- Facebook: https://www.facebook.com/gpcupc
+- Instagram: https://www.instagram.com/gpcupc
+- LinkedIn: https://www.linkedin.com/company/programacion-competitiva-upc
+- YouTube: https://www.youtube.com/@GPCUPC

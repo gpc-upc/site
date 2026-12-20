@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gpc-upc.github.io/site/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://gpc-upc.github.io/site/images/portada.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gpc-upc.github.io/site/integrantes.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gpc-upc.github.io/site/contest.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://gpc-upc.github.io/site/images/concurso-icpc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gpc-upc.github.io/site/images/concurso-codevita.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gpc-upc.github.io/site/images/concurso-mfp.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gpc-upc.github.io/site/images/concurso-codificadas.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gpc-upc.github.io/site/admision.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+</urlset>
