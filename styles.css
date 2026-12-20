@@ -931,8 +931,13 @@ table.dataTable.no-footer {
     grid-template-columns: repeat(2, 1fr);
   }
   .members {
-    grid-template-columns: repeat(auto-fit, minmax(190px, 230px));
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+  }
+  .member {
+    flex: 0 1 230px;
+    min-width: 190px;
   }
   .footer__grid {
     grid-template-columns: 2fr 1fr 1fr;
