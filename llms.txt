@@ -6,8 +6,13 @@
 
 - [Inicio](https://gpc-upc.github.io/site/): qué es el GPC-UPC y qué es la programación competitiva.
 - [Integrantes](https://gpc-upc.github.io/site/integrantes.html): coaches y Grupo Senior.
+- [Logros](https://gpc-upc.github.io/site/logros.html): resultados más importantes del grupo.
 - [Concursos](https://gpc-upc.github.io/site/contest.html): ICPC, TCS CodeVita, Maratón Femenina de Programación (MFP) y Codificadas.
 - [Admisión](https://gpc-upc.github.io/site/admision.html): ingresantes 2026. Hay convocatorias de admisión al final de cada ciclo.
+
+## Logros
+
+- Medalla de bronce en el CodeVita 2026: Sebastian Valdivia (Ciencias de la Computación) logró el 3.er puesto a nivel mundial en la Gran Final del CodeVita, luego de haber enfrentado a más de 146 mil estudiantes de 109 países.
 
 ## Concursos en los que participamos
 

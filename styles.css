@@ -1000,3 +1000,24 @@ table.dataTable.no-footer {
     padding: 3.5rem;
   }
 }
+
+/* ---------- Logros ---------- */
+
+.card__body > h2:first-child {
+  margin-top: 0;
+}
+
+.card__media--empty {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(88, 30, 141, 0.08), rgba(60, 200, 230, 0.1));
+  color: var(--violet);
+  font-size: 3rem;
+}
+
+@media (min-width: 640px) {
+  .cards--center {
+    grid-template-columns: repeat(auto-fit, minmax(0, 540px));
+    justify-content: center;
+  }
+}
